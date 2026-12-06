@@ -16,7 +16,8 @@ nixpkgs and keeps its data in SQLite.
 4. Open `https://audiobooks.<your domain>` and make the root account.
 5. Under Settings, Libraries, add a library for each kind of media, with a
    folder under `/media` (such as `/media/audiobooks` and
-   `/media/podcasts`). Audiobookshelf scans it and watches it for changes.
+   `/media/podcasts`), then click Scan on it. After that it watches the
+   folder for changes.
 
 The phone apps sign in at the same address. Uploads through the web page
 are limited to 10 GB a request by the route.
