@@ -76,6 +76,12 @@ To restore, or to move an existing install in:
 <!-- manifest:start -->
 <!-- Made from homelab-stack.json. Change the manifest, not these lines. -->
 
+Audiobookshelf server for audiobooks and podcasts.
+
+## Services
+
+- [Audiobookshelf](https://www.audiobookshelf.org) (`audiobookshelf.service`): Self-hosted audiobook and podcast server.
+
 ## Grants
 
 You approve each of these before the stack starts.
@@ -111,7 +117,7 @@ An update is kept when all of this holds, and rolled back when it does not.
 - `audiobookshelf.service` is active.
 - Port 13378 answers at `/healthcheck`.
 
-Manifest version 1.0, built with nixpkgs `nixos-unstable`. Runs on [homelab-ngx](https://github.com/homelab-ngx/homelab-ngx).
+Manifest version 1.1, built with nixpkgs `nixos-unstable`. Runs on [homelab-ngx](https://github.com/homelab-ngx/homelab-ngx).
 
 <!-- manifest:end -->
 
