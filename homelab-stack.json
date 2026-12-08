@@ -1,9 +1,18 @@
 {
   "$schema": "https://homelab-ngx.com/schema/stack-1.json",
-  "version": "1.0",
+  "version": "1.1",
   "name": "audiobookshelf",
+  "description": "Audiobookshelf server for audiobooks and podcasts.",
   "nixpkgs": "nixos-unstable",
-  "services": [{ "unit": "audiobookshelf.service", "package": "config.services.audiobookshelf.package" }],
+  "services": [
+    {
+      "unit": "audiobookshelf.service",
+      "label": "Audiobookshelf",
+      "description": "Self-hosted audiobook and podcast server.",
+      "upstream": "https://www.audiobookshelf.org",
+      "package": "config.services.audiobookshelf.package"
+    }
+  ],
   "grants": {
     "routes": [{ "host": "audiobooks", "port": 13378, "max_body": "10GB" }]
   },
